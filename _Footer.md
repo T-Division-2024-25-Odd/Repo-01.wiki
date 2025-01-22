@@ -1,0 +1,8 @@
+DC MOTOR SELECTION
+100RPM DC Motor
+TORQUE=12W/10.47 rad/sec
+     T =1.14 Nm
+
+10RPM DC MOTOR
+TORQUE=12W/1.046 rad/sec
+     T=11.304 Nm
