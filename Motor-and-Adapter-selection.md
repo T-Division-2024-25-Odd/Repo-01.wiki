@@ -18,8 +18,7 @@ Angular velocity=(speed/60)*2*pi
 TORQUE=12W/1.046 rad/sec
  T=11.304 Nm
 
-
-![WhatsApp Image 2025-01-22 at 22 17 20_412cfb64](https://github.com/user-attachments/assets/9d211124-5e0a-4e34-bceb-a1080aa43511)
+![WhatsApp Image 2025-01-23 at 01 16 30_c1ab9850](https://github.com/user-attachments/assets/5f8ae75f-934b-4319-b397-b5917f96b112)
 
 
 2.EMBODIED ENERGY FOR MOTOR SELECTION -
