@@ -18,11 +18,13 @@ Angular velocity=(speed/60)*2*pi
 TORQUE=12W/1.046 rad/sec
  T=11.304 Nm
 
-![WhatsApp Image 2025-01-23 at 01 16 30_c1ab9850](https://github.com/user-attachments/assets/5f8ae75f-934b-4319-b397-b5917f96b112)
+
+![CX](https://github.com/user-attachments/assets/027387cf-eac3-4c1d-9ee9-15153eead916)
+
 
 
 2.EMBODIED ENERGY FOR MOTOR SELECTION -
-![WhatsApp Image 2025-01-22 at 22 15 25_ba9f4ba3](https://github.com/user-attachments/assets/75307979-33df-4419-baa8-4ef7646adae8)
+![WhatsApp Image 2025-01-23 at 01 16 30_c1ab9850](https://github.com/user-attachments/assets/5f8ae75f-934b-4319-b397-b5917f96b112)
 
 3.ARDUINO CODE-
 
