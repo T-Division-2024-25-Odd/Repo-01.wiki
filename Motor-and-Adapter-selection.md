@@ -19,6 +19,7 @@ TORQUE=12W/1.046 rad/sec
  T=11.304 Nm
 
 2.EMBODIED ENERGY FOR MOTOR SELECTION -
+
 Embodied Energy for Acrylic Sheet
 
 1. Dimensions:
