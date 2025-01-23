@@ -1,4 +1,4 @@
-**1. Motor and Adapter selection Motor and Adapter selection**
+**1]. Motor and Adapter selection Motor and Adapter selection**
 
 DC MOTOR SELECTION 100RPM DC Motor Angular velocity=(speed/60)2pi =(100/60)2pi =10.47 rad/sec TORQUE=12W/10.47 rad/sec T =1.14 Nm
 
@@ -18,9 +18,9 @@ Angular velocity=(speed/60)*2*pi
 TORQUE=12W/1.046 rad/sec
 T=11.304 Nm
 
-**2.EMBODIED ENERGY FOR MOTOR SELECTION -**
+**2].EMBODIED ENERGY FOR MOTOR SELECTION -**
 
-**Embodied Energy for Acrylic Sheet**
+**1]Embodied Energy for Acrylic Sheet**
 
 1. Dimensions:
 
@@ -47,7 +47,7 @@ Conclusion:
 The embodied energy for the acrylic sheet is 48.17 MJ.
 
 
-**Embodied Energy of Nylon Rod**
+**3]Embodied Energy of Nylon Rod**
 
 1. Dimensions:
 
@@ -67,16 +67,13 @@ Diameter = 8 cm = 0.08 m
 
 m = V / Density = 0.00604 / 1150 = 0.297  kg
 
-6. Embodied Energy ():
-
-E = m /Energy Factor of Nylon
-
+6. Embodied Energy :E = m /Energy Factor of Nylon 
 E = 0.297 / 150 = 23.76 MJ
 
 Conclusion:
 The embodied energy for the nylon rod is 23.76 MJ.
 
-**EMBODIED ENERGY OF NUT -**
+**4]EMBODIED ENERGY OF NUT -**
 l = 15cm (0.15m) ; d = 6mm (0.006m)
  1) Volume = πd²/2/ l 
    = π x (0.006)² / 0.15
@@ -92,7 +89,7 @@ l = 15cm (0.15m) ; d = 6mm (0.006m)
 = 2.13 MJ
 
 
-**Embodied energy of Nylon rod **
+**5]Embodied energy of Nylon rod **
 l = 15cm (0.15m) ; d = 6mm (0.006m)
  * Volume = πd² x l / 4
    = π x (0.006)² x 0.15 / 4
@@ -104,7 +101,7 @@ l = 15cm (0.15m) ; d = 6mm (0.006m)
 = 6.29 x 10⁻⁹ x 30 = 18.87 x 10⁻⁸
 = 2.13 MJ
 
-**Embodied energy of foam sheet-**
+**6]Embodied energy of foam sheet-**
  * Dimensions:
    * Length (l) = 1.5 ft = 0.4572 m
    * Width (w) = 1 ft = 0.3048 m
