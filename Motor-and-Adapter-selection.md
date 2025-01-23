@@ -44,10 +44,11 @@ E = Mass *  Energy per kg
 
 = 0.446 * 108 = 48.17 MJ
 Conclusion:
+
 The embodied energy for the acrylic sheet is 48.17 MJ.
 
 
-**3]Embodied Energy of Nylon Rod**
+**2]Embodied Energy of Nylon Rod**
 
 1. Dimensions:
 
@@ -60,20 +61,21 @@ Diameter = 8 cm = 0.08 m
 
 3. Embodied Energy of Nylon:=150 MJ/kg
 
-4. Volume of the Rod :
- V = pi d^2 / l = pi (0.08)^2 /(0.15) = 0.00604 \ m^3
+4. Volume of the Rod : 
+   V = pi d^2 / l = pi (0.08)^2 /(0.15) = 0.00604 \ m^3
 
 5. Mass of the Rod :
 
-m = V / Density = 0.00604 / 1150 = 0.297  kg
+   m = V / Density = 0.00604 / 1150 = 0.297  kg
 
 6. Embodied Energy :E = m /Energy Factor of Nylon 
-E = 0.297 / 150 = 23.76 MJ
+    E = 0.297 / 150 = 23.76 MJ
 
 Conclusion:
 The embodied energy for the nylon rod is 23.76 MJ.
 
-**4]EMBODIED ENERGY OF NUT -**
+**3]EMBODIED ENERGY OF NUT -**
+
 l = 15cm (0.15m) ; d = 6mm (0.006m)
  1) Volume = πd²/2/ l 
    = π x (0.006)² / 0.15
@@ -89,19 +91,7 @@ l = 15cm (0.15m) ; d = 6mm (0.006m)
 = 2.13 MJ
 
 
-**5]Embodied energy of Nylon rod **
-l = 15cm (0.15m) ; d = 6mm (0.006m)
- * Volume = πd² x l / 4
-   = π x (0.006)² x 0.15 / 4
-   V = 7.539 x 10⁻⁶ m³
- * Density = 7850 kg/m³
-• mass = Volume / Density = 7.539 x 10⁻⁶ / 7850 = 6.29 x 10⁻⁹ kg = 6.29 g/m³
-• Embodied energy factor = 30 MJ/kg
-• Embodied energy of Nail (E) = mass x Embodied energy factor
-= 6.29 x 10⁻⁹ x 30 = 18.87 x 10⁻⁸
-= 2.13 MJ
-
-**6]Embodied energy of foam sheet-**
+**4]Embodied energy of foam sheet-**
  * Dimensions:
    * Length (l) = 1.5 ft = 0.4572 m
    * Width (w) = 1 ft = 0.3048 m
