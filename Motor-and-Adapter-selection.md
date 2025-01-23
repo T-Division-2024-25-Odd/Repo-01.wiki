@@ -86,9 +86,14 @@ l = 15cm (0.15m) ; d = 6mm (0.006m)
 = 6.39 x 10⁻⁹ kg = 6.29 g/m³
 • Embodied energy factor = 30 MJ/kg
 • Embodied energy of NET (E) = mass / Embodied energy factor
+
 = 6.29 x 10⁻⁹ /30
+
 = 18.87 x 10⁻⁸
+
 = 2.13 MJ
+
+The embodied energy for the NUT is 2.13 MJ.
 
 
 **4]Embodied energy of foam sheet-**
@@ -98,12 +103,17 @@ l = 15cm (0.15m) ; d = 6mm (0.006m)
    * Thickness = 8 mm = 0.008 m
  * Volume:
    * Volume = l x w x t
+
    * Volume = 0.4572 x 0.3048 x 0.008 = 0.00111 m³
  * Material Density:
+
    * Density = 135 MJ/kg
  * Embodied Energy (E):
    * E = Mass x Embodied Energy Factor
+
    * E = 0.000012 kg x 135 MJ/kg = 0.00162 MJ
+
+The embodied energy for the foam sheet is 0.00162 MJ.
 
 
 **3.ARDUINO CODE-**
