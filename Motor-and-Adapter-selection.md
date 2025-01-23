@@ -199,4 +199,3 @@ void stopMotors() {
   digitalWrite(motor2Pin1, LOW);
   digitalWrite(motor2Pin2, LOW);
 }
-
