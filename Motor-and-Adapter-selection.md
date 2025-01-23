@@ -76,9 +76,22 @@ E = 0.297 / 150 = 23.76 MJ
 Conclusion:
 The embodied energy for the nylon rod is 23.76 MJ.
 
+**EMBODIED ENERGY OF NUT -**
+l = 15cm (0.15m) ; d = 6mm (0.006m)
+ 1) Volume = πd²/2/ l 
+   = π x (0.006)² / 0.15
+   V = 7.539 x 10⁻⁶ m³
+ 2) Density = 7850 kg/m³
+• mass = Volume / Density
+= 0.1889 / 7850
+= 6.39 x 10⁻⁹ kg = 6.29 g/m³
+• Embodied energy factor = 30 MJ/kg
+• Embodied energy of NET (E) = mass / Embodied energy factor
+= 6.29 x 10⁻⁹ /30
+= 18.87 x 10⁻⁸
+= 2.13 MJ
 
 
-![WhatsApp Image 2025-01-23 at 10 18 32_eb48f51b](https://github.com/user-attachments/assets/e6d5b196-3778-4ec4-9199-f9abdb0caf79)
 ![WhatsApp Image 2025-01-23 at 10 18 33_f43cef83](https://github.com/user-attachments/assets/31272a46-5e56-4945-a0e1-71db44b8dfe4)
 
 3.ARDUINO CODE-
