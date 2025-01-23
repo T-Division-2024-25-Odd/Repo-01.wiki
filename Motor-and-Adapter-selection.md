@@ -18,7 +18,7 @@ Angular velocity=(speed/60)*2*pi
 TORQUE=12W/1.046 rad/sec
  T=11.304 Nm
 
-2.EMBODIED ENERGY FOR MOTOR SELECTION -
+**2.EMBODIED ENERGY FOR MOTOR SELECTION -**
 
 Embodied Energy for Acrylic Sheet
 
@@ -47,7 +47,7 @@ Conclusion:
 The embodied energy for the acrylic sheet is 48.17 MJ.
 
 
-Embodied Energy of Nylon Rod
+**Embodied Energy of Nylon Rod**
 
 1. Dimensions:
 
