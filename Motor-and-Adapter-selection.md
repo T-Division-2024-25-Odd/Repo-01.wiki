@@ -47,10 +47,37 @@ Conclusion:
 The embodied energy for the acrylic sheet is 48.17 MJ.
 
 
+Embodied Energy of Nylon Rod
+
+1. Dimensions:
+
+Length = 15 cm = 0.15 m
+
+Diameter = 8 cm = 0.08 m
+
+
+2. Density of Nylon Rod:=1150kg/m^3
+
+3. Embodied Energy of Nylon:=150 MJ/kg
+
+4. Volume of the Rod :
+ V = pi d^2 / l = pi (0.08)^2 /(0.15) = 0.00604 \ m^3
+
+5. Mass of the Rod :
+
+m = V / Density = 0.00604 / 1150 = 0.297  kg
+
+6. Embodied Energy ():
+
+E = m /Energy Factor of Nylon
+
+E = 0.297 / 150 = 23.76 MJ
+
+Conclusion:
+The embodied energy for the nylon rod is 23.76 MJ.
 
 
 
-![WhatsApp Image 2025-01-23 at 10 18 33_f43cef83](https://github.com/user-attachments/assets/724f66ab-8067-4606-8806-fea62fc009fa)
 ![WhatsApp Image 2025-01-23 at 10 18 32_eb48f51b](https://github.com/user-attachments/assets/e6d5b196-3778-4ec4-9199-f9abdb0caf79)
 ![WhatsApp Image 2025-01-23 at 10 18 33_f43cef83](https://github.com/user-attachments/assets/31272a46-5e56-4945-a0e1-71db44b8dfe4)
 
