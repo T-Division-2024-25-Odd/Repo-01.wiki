@@ -1,4 +1,4 @@
-1. Motor and Adapter selection Motor and Adapter selection
+**1. Motor and Adapter selection Motor and Adapter selection**
 
 DC MOTOR SELECTION 100RPM DC Motor Angular velocity=(speed/60)2pi =(100/60)2pi =10.47 rad/sec TORQUE=12W/10.47 rad/sec T =1.14 Nm
 
@@ -8,19 +8,19 @@ DC MOTOR SELECTION
 Angular velocity=(speed/60)*2*pi
 =(100/60)*2*pi
 =10.47 rad/sec
-TORQUE=12W/10.47 rad/sec
-     T =1.14 Nm
+TORQUE=12W/10.47 rad/sec 
+T =1.14 Nm
 
 10RPM DC MOTOR
 Angular velocity=(speed/60)*2*pi
 =(10/60)*2*pi
 =1.046 rad/sec
 TORQUE=12W/1.046 rad/sec
- T=11.304 Nm
+T=11.304 Nm
 
 **2.EMBODIED ENERGY FOR MOTOR SELECTION -**
 
-Embodied Energy for Acrylic Sheet
+**Embodied Energy for Acrylic Sheet**
 
 1. Dimensions:
 
@@ -92,9 +92,34 @@ l = 15cm (0.15m) ; d = 6mm (0.006m)
 = 2.13 MJ
 
 
-![WhatsApp Image 2025-01-23 at 10 18 33_f43cef83](https://github.com/user-attachments/assets/31272a46-5e56-4945-a0e1-71db44b8dfe4)
+**Embodied energy of Nylon rod **
+l = 15cm (0.15m) ; d = 6mm (0.006m)
+ * Volume = πd² x l / 4
+   = π x (0.006)² x 0.15 / 4
+   V = 7.539 x 10⁻⁶ m³
+ * Density = 7850 kg/m³
+• mass = Volume / Density = 7.539 x 10⁻⁶ / 7850 = 6.29 x 10⁻⁹ kg = 6.29 g/m³
+• Embodied energy factor = 30 MJ/kg
+• Embodied energy of Nail (E) = mass x Embodied energy factor
+= 6.29 x 10⁻⁹ x 30 = 18.87 x 10⁻⁸
+= 2.13 MJ
 
-3.ARDUINO CODE-
+**Embodied energy of foam sheet-**
+ * Dimensions:
+   * Length (l) = 1.5 ft = 0.4572 m
+   * Width (w) = 1 ft = 0.3048 m
+   * Thickness = 8 mm = 0.008 m
+ * Volume:
+   * Volume = l x w x t
+   * Volume = 0.4572 x 0.3048 x 0.008 = 0.00111 m³
+ * Material Density:
+   * Density = 135 MJ/kg
+ * Embodied Energy (E):
+   * E = Mass x Embodied Energy Factor
+   * E = 0.000012 kg x 135 MJ/kg = 0.00162 MJ
+
+
+**3.ARDUINO CODE-**
 
 // Motor A (Motor 1) Pins
 const int motor1Pin1 = 2;
